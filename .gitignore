@@ -1,0 +1,12 @@
+# Logs and temp exports
+*.log
+*.tmp
+*.dmp
+
+# Diagnostic output
+diagnostics/
+output/
+
+# Windows noise
+Thumbs.db
+Desktop.ini
